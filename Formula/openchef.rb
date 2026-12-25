@@ -1,25 +1,25 @@
 class Openchef < Formula
   desc "Orchestrate AI coding agents (Claude Code, Codex, Antigravity) across your subscriptions"
   homepage "https://openchef-agent.vercel.app/"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ugurboz/openchef/releases/download/v0.1.1/openchef-aarch64-apple-darwin.tar.xz"
-      sha256 "22ebda55337630d6f3c8d8f6fec6a112c894667e111fec63ca6555830f478773"
+      url "https://github.com/ugurboz/openchef/releases/download/v0.1.2/openchef-aarch64-apple-darwin.tar.xz"
+      sha256 "48cbc59326b26bd0455b7b5293a6051b3a6b01a88cff51035860a6fded0034b8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ugurboz/openchef/releases/download/v0.1.1/openchef-x86_64-apple-darwin.tar.xz"
-      sha256 "467d99a5aeb2c1134ce9839e7d940d9e11ba0fec322765ebfe8ff509962db0a9"
+      url "https://github.com/ugurboz/openchef/releases/download/v0.1.2/openchef-x86_64-apple-darwin.tar.xz"
+      sha256 "970491a4cf99e5a626c2bea9c4708f6c605daab52d88729378af18bc06c9fb6c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ugurboz/openchef/releases/download/v0.1.1/openchef-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "13b4e44736a8be403d94ebde9a9c0988699addb656720235a1d095728d546bf2"
+      url "https://github.com/ugurboz/openchef/releases/download/v0.1.2/openchef-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "085508dceec111a93eb384ea4ea1ba00c22e078a7fe0da2134f000a4ed1ef44c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ugurboz/openchef/releases/download/v0.1.1/openchef-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ea238a9aef46eb51e0cdf755d30d830514416cdbec9bccc84ffc94d077c772b7"
+      url "https://github.com/ugurboz/openchef/releases/download/v0.1.2/openchef-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f7be21d134d5b982694450eb50c2a66f053d6fe13a26b45da94a33496f5cc111"
     end
   end
   license "Apache-2.0"
